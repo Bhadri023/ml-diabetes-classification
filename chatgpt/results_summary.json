@@ -1,0 +1,3602 @@
+{
+  "experiment": {
+    "seed": 733,
+    "models": [
+      "Random Forest",
+      "XGBoost"
+    ],
+    "randomized_search_draws_per_cut_model": 25,
+    "stratified_group_folds": 5,
+    "search_selection_metric": "log loss; lower is better",
+    "weighting": "uniform; no class or sample weights",
+    "threads": 1,
+    "curve_group_fraction": 0.2,
+    "curve_rows": [
+      12,
+      18,
+      25,
+      28,
+      47,
+      48,
+      50,
+      59,
+      64,
+      69,
+      76,
+      79,
+      90,
+      94,
+      100,
+      107,
+      114,
+      116,
+      128,
+      134,
+      148,
+      175,
+      176,
+      179,
+      190,
+      198,
+      204,
+      205,
+      208,
+      212,
+      215,
+      217,
+      239,
+      242,
+      251,
+      255,
+      259,
+      261,
+      262,
+      266,
+      289,
+      303,
+      310,
+      311,
+      322,
+      329,
+      342,
+      349,
+      350,
+      351,
+      361,
+      366,
+      394,
+      396,
+      398,
+      403,
+      405,
+      407,
+      419,
+      425,
+      430,
+      433,
+      434,
+      443,
+      450,
+      466,
+      475,
+      479,
+      481,
+      485,
+      487,
+      488,
+      490,
+      491,
+      511,
+      512,
+      520,
+      526,
+      534,
+      544,
+      581,
+      589,
+      591,
+      603,
+      609,
+      612,
+      615,
+      618,
+      620,
+      625,
+      654,
+      669,
+      672,
+      698,
+      717,
+      722,
+      724,
+      729,
+      735,
+      743,
+      745,
+      750,
+      752,
+      755,
+      760,
+      761,
+      777
+    ],
+    "test_and_fit_rows": {
+      "84/16": {
+        "train_rows_before_curve_reservation": 652,
+        "fit_rows_after_curve_reservation": 545,
+        "test_rows": 124
+      },
+      "69/31": {
+        "train_rows_before_curve_reservation": 537,
+        "fit_rows_after_curve_reservation": 430,
+        "test_rows": 239
+      }
+    },
+    "row_15": {
+      "84/16": "test",
+      "69/31": "test"
+    },
+    "row_91": {
+      "84/16": "test",
+      "69/31": "test"
+    },
+    "matching_original_groups": [
+      [
+        80,
+        778
+      ],
+      [
+        265,
+        771
+      ],
+      [
+        267,
+        773
+      ],
+      [
+        311,
+        777
+      ],
+      [
+        418,
+        776
+      ],
+      [
+        459,
+        774
+      ],
+      [
+        555,
+        772
+      ],
+      [
+        740,
+        775
+      ]
+    ]
+  },
+  "searches": {
+    "84/16": {
+      "Random Forest": {
+        "best_parameters": {
+          "n_estimators": 150,
+          "min_samples_leaf": 4,
+          "max_samples": 0.85,
+          "max_features": 1.0,
+          "max_depth": 4
+        },
+        "best_mean_cv_log_loss": 0.4704106742785349,
+        "draws": [
+          {
+            "draw": 1,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 2,
+              "max_samples": 1.0,
+              "max_features": "sqrt",
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.48131472473182174,
+            "std_cv_log_loss": 0.028793514839887905
+          },
+          {
+            "draw": 2,
+            "parameters": {
+              "n_estimators": 200,
+              "min_samples_leaf": 2,
+              "max_samples": 1.0,
+              "max_features": 1.0,
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.4922087696141202,
+            "std_cv_log_loss": 0.03251368300241952
+          },
+          {
+            "draw": 3,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 1,
+              "max_samples": null,
+              "max_features": "sqrt",
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.4827572774540834,
+            "std_cv_log_loss": 0.029510426507664035
+          },
+          {
+            "draw": 4,
+            "parameters": {
+              "n_estimators": 200,
+              "min_samples_leaf": 1,
+              "max_samples": 0.85,
+              "max_features": 1.0,
+              "max_depth": 4
+            },
+            "mean_cv_log_loss": 0.47655050282003913,
+            "std_cv_log_loss": 0.03878191333166777
+          },
+          {
+            "draw": 5,
+            "parameters": {
+              "n_estimators": 50,
+              "min_samples_leaf": 4,
+              "max_samples": 0.85,
+              "max_features": 1.0,
+              "max_depth": 4
+            },
+            "mean_cv_log_loss": 0.4736603328087985,
+            "std_cv_log_loss": 0.04324770191493648
+          },
+          {
+            "draw": 6,
+            "parameters": {
+              "n_estimators": 200,
+              "min_samples_leaf": 1,
+              "max_samples": 0.85,
+              "max_features": 0.7,
+              "max_depth": 4
+            },
+            "mean_cv_log_loss": 0.4723194073361875,
+            "std_cv_log_loss": 0.03466024561792411
+          },
+          {
+            "draw": 7,
+            "parameters": {
+              "n_estimators": 50,
+              "min_samples_leaf": 4,
+              "max_samples": 0.7,
+              "max_features": 1.0,
+              "max_depth": 8
+            },
+            "mean_cv_log_loss": 0.48576144480505096,
+            "std_cv_log_loss": 0.032619291295550384
+          },
+          {
+            "draw": 8,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 1,
+              "max_samples": 0.7,
+              "max_features": 1.0,
+              "max_depth": null
+            },
+            "mean_cv_log_loss": 0.48544204028270066,
+            "std_cv_log_loss": 0.02873383860306913
+          },
+          {
+            "draw": 9,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 1,
+              "max_samples": 1.0,
+              "max_features": "sqrt",
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.4827572774540834,
+            "std_cv_log_loss": 0.029510426507664035
+          },
+          {
+            "draw": 10,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 1,
+              "max_samples": 0.85,
+              "max_features": 0.7,
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.4843616877523503,
+            "std_cv_log_loss": 0.04279280047580776
+          },
+          {
+            "draw": 11,
+            "parameters": {
+              "n_estimators": 150,
+              "min_samples_leaf": 4,
+              "max_samples": 0.85,
+              "max_features": 1.0,
+              "max_depth": 4
+            },
+            "mean_cv_log_loss": 0.4704106742785349,
+            "std_cv_log_loss": 0.035779607007898596
+          },
+          {
+            "draw": 12,
+            "parameters": {
+              "n_estimators": 150,
+              "min_samples_leaf": 2,
+              "max_samples": null,
+              "max_features": 1.0,
+              "max_depth": 4
+            },
+            "mean_cv_log_loss": 0.47374558892909013,
+            "std_cv_log_loss": 0.037758900883484645
+          },
+          {
+            "draw": 13,
+            "parameters": {
+              "n_estimators": 50,
+              "min_samples_leaf": 1,
+              "max_samples": 1.0,
+              "max_features": 0.7,
+              "max_depth": 8
+            },
+            "mean_cv_log_loss": 0.48364775713338437,
+            "std_cv_log_loss": 0.02730408399672743
+          },
+          {
+            "draw": 14,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 2,
+              "max_samples": 1.0,
+              "max_features": 1.0,
+              "max_depth": 8
+            },
+            "mean_cv_log_loss": 0.4899910409179299,
+            "std_cv_log_loss": 0.040211381083014364
+          },
+          {
+            "draw": 15,
+            "parameters": {
+              "n_estimators": 200,
+              "min_samples_leaf": 2,
+              "max_samples": 0.7,
+              "max_features": "sqrt",
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.47220976874197673,
+            "std_cv_log_loss": 0.028647738444138652
+          },
+          {
+            "draw": 16,
+            "parameters": {
+              "n_estimators": 50,
+              "min_samples_leaf": 2,
+              "max_samples": null,
+              "max_features": 0.7,
+              "max_depth": 8
+            },
+            "mean_cv_log_loss": 0.48289048033557913,
+            "std_cv_log_loss": 0.021241385227967893
+          },
+          {
+            "draw": 17,
+            "parameters": {
+              "n_estimators": 200,
+              "min_samples_leaf": 2,
+              "max_samples": 0.85,
+              "max_features": 1.0,
+              "max_depth": 8
+            },
+            "mean_cv_log_loss": 0.4857373796939649,
+            "std_cv_log_loss": 0.030597522762137962
+          },
+          {
+            "draw": 18,
+            "parameters": {
+              "n_estimators": 200,
+              "min_samples_leaf": 4,
+              "max_samples": null,
+              "max_features": "sqrt",
+              "max_depth": 8
+            },
+            "mean_cv_log_loss": 0.4739611035983506,
+            "std_cv_log_loss": 0.0294442691410243
+          },
+          {
+            "draw": 19,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 2,
+              "max_samples": 0.85,
+              "max_features": "sqrt",
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.48124008826311143,
+            "std_cv_log_loss": 0.025414238729019566
+          },
+          {
+            "draw": 20,
+            "parameters": {
+              "n_estimators": 50,
+              "min_samples_leaf": 2,
+              "max_samples": 0.7,
+              "max_features": "sqrt",
+              "max_depth": 4
+            },
+            "mean_cv_log_loss": 0.48923056594351255,
+            "std_cv_log_loss": 0.03427603608661003
+          },
+          {
+            "draw": 21,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 4,
+              "max_samples": null,
+              "max_features": "sqrt",
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.4760273112361572,
+            "std_cv_log_loss": 0.027191003079664957
+          },
+          {
+            "draw": 22,
+            "parameters": {
+              "n_estimators": 200,
+              "min_samples_leaf": 1,
+              "max_samples": null,
+              "max_features": 1.0,
+              "max_depth": 6
+            },
+            "mean_cv_log_loss": 0.48033849735458267,
+            "std_cv_log_loss": 0.03532691659346788
+          },
+          {
+            "draw": 23,
+            "parameters": {
+              "n_estimators": 50,
+              "min_samples_leaf": 1,
+              "max_samples": 0.85,
+              "max_features": 1.0,
+              "max_depth": 6
+            },
+            "mean_cv_log_loss": 0.48816750032331546,
+            "std_cv_log_loss": 0.04635136439699592
+          },
+          {
+            "draw": 24,
+            "parameters": {
+              "n_estimators": 50,
+              "min_samples_leaf": 4,
+              "max_samples": 0.85,
+              "max_features": "sqrt",
+              "max_depth": 6
+            },
+            "mean_cv_log_loss": 0.47669836677171296,
+            "std_cv_log_loss": 0.028128437012634545
+          },
+          {
+            "draw": 25,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 2,
+              "max_samples": 1.0,
+              "max_features": "sqrt",
+              "max_depth": 6
+            },
+            "mean_cv_log_loss": 0.47853602503809595,
+            "std_cv_log_loss": 0.03090324055089866
+          }
+        ],
+        "n_iter": 25,
+        "folds": 5,
+        "scoring": "neg_log_loss"
+      },
+      "XGBoost": {
+        "best_parameters": {
+          "subsample": 0.85,
+          "reg_lambda": 0.5,
+          "n_estimators": 100,
+          "min_child_weight": 3,
+          "max_depth": 2,
+          "learning_rate": 0.05,
+          "colsample_bytree": 1.0
+        },
+        "best_mean_cv_log_loss": 0.46620825391691845,
+        "draws": [
+          {
+            "draw": 1,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 0.5,
+              "n_estimators": 100,
+              "min_child_weight": 3,
+              "max_depth": 2,
+              "learning_rate": 0.05,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.46620825391691845,
+            "std_cv_log_loss": 0.04087542011140779
+          },
+          {
+            "draw": 2,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 3.0,
+              "n_estimators": 200,
+              "min_child_weight": 1,
+              "max_depth": 3,
+              "learning_rate": 0.2,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.5882810534048797,
+            "std_cv_log_loss": 0.035403411703244
+          },
+          {
+            "draw": 3,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 3.0,
+              "n_estimators": 150,
+              "min_child_weight": 1,
+              "max_depth": 5,
+              "learning_rate": 0.1,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.5401890202290538,
+            "std_cv_log_loss": 0.03553045537870973
+          },
+          {
+            "draw": 4,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 3.0,
+              "n_estimators": 200,
+              "min_child_weight": 3,
+              "max_depth": 3,
+              "learning_rate": 0.05,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.4859103266208999,
+            "std_cv_log_loss": 0.03695818733822237
+          },
+          {
+            "draw": 5,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 0.5,
+              "n_estimators": 150,
+              "min_child_weight": 3,
+              "max_depth": 3,
+              "learning_rate": 0.1,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.5245911851655289,
+            "std_cv_log_loss": 0.03390755958098825
+          },
+          {
+            "draw": 6,
+            "parameters": {
+              "subsample": 1.0,
+              "reg_lambda": 5.0,
+              "n_estimators": 100,
+              "min_child_weight": 1,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "colsample_bytree": 0.85
+            },
+            "mean_cv_log_loss": 0.4800029639139698,
+            "std_cv_log_loss": 0.0335713510747446
+          },
+          {
+            "draw": 7,
+            "parameters": {
+              "subsample": 1.0,
+              "reg_lambda": 5.0,
+              "n_estimators": 200,
+              "min_child_weight": 3,
+              "max_depth": 3,
+              "learning_rate": 0.05,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.4726032140182947,
+            "std_cv_log_loss": 0.03477547080822604
+          },
+          {
+            "draw": 8,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 3.0,
+              "n_estimators": 200,
+              "min_child_weight": 3,
+              "max_depth": 4,
+              "learning_rate": 0.1,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.531134997474363,
+            "std_cv_log_loss": 0.020646795970071987
+          },
+          {
+            "draw": 9,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 3.0,
+              "n_estimators": 100,
+              "min_child_weight": 3,
+              "max_depth": 5,
+              "learning_rate": 0.1,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.4930498634407048,
+            "std_cv_log_loss": 0.028882594429613072
+          },
+          {
+            "draw": 10,
+            "parameters": {
+              "subsample": 1.0,
+              "reg_lambda": 5.0,
+              "n_estimators": 100,
+              "min_child_weight": 5,
+              "max_depth": 5,
+              "learning_rate": 0.1,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.4954156439249958,
+            "std_cv_log_loss": 0.03087142803361337
+          },
+          {
+            "draw": 11,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 5.0,
+              "n_estimators": 150,
+              "min_child_weight": 5,
+              "max_depth": 4,
+              "learning_rate": 0.03,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.4753503150395152,
+            "std_cv_log_loss": 0.03379228103077043
+          },
+          {
+            "draw": 12,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 5.0,
+              "n_estimators": 50,
+              "min_child_weight": 3,
+              "max_depth": 5,
+              "learning_rate": 0.2,
+              "colsample_bytree": 0.85
+            },
+            "mean_cv_log_loss": 0.4965622349985613,
+            "std_cv_log_loss": 0.03071691378545664
+          },
+          {
+            "draw": 13,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 1.0,
+              "n_estimators": 100,
+              "min_child_weight": 1,
+              "max_depth": 3,
+              "learning_rate": 0.1,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.5022587846444516,
+            "std_cv_log_loss": 0.04161898217271328
+          },
+          {
+            "draw": 14,
+            "parameters": {
+              "subsample": 1.0,
+              "reg_lambda": 1.0,
+              "n_estimators": 50,
+              "min_child_weight": 3,
+              "max_depth": 4,
+              "learning_rate": 0.1,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.4693333290298057,
+            "std_cv_log_loss": 0.030299072609121763
+          },
+          {
+            "draw": 15,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 0.5,
+              "n_estimators": 100,
+              "min_child_weight": 5,
+              "max_depth": 5,
+              "learning_rate": 0.2,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.5587499389671271,
+            "std_cv_log_loss": 0.016886294500985968
+          },
+          {
+            "draw": 16,
+            "parameters": {
+              "subsample": 1.0,
+              "reg_lambda": 5.0,
+              "n_estimators": 150,
+              "min_child_weight": 1,
+              "max_depth": 3,
+              "learning_rate": 0.03,
+              "colsample_bytree": 0.85
+            },
+            "mean_cv_log_loss": 0.47997162690163914,
+            "std_cv_log_loss": 0.03553947832644785
+          },
+          {
+            "draw": 17,
+            "parameters": {
+              "subsample": 1.0,
+              "reg_lambda": 5.0,
+              "n_estimators": 50,
+              "min_child_weight": 5,
+              "max_depth": 4,
+              "learning_rate": 0.1,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.4770401542468858,
+            "std_cv_log_loss": 0.03526323335458548
+          },
+          {
+            "draw": 18,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 3.0,
+              "n_estimators": 100,
+              "min_child_weight": 1,
+              "max_depth": 2,
+              "learning_rate": 0.2,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.47949014265364215,
+            "std_cv_log_loss": 0.03919321325774802
+          },
+          {
+            "draw": 19,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 5.0,
+              "n_estimators": 50,
+              "min_child_weight": 1,
+              "max_depth": 3,
+              "learning_rate": 0.03,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.5143629546055444,
+            "std_cv_log_loss": 0.020967302956409813
+          },
+          {
+            "draw": 20,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 0.5,
+              "n_estimators": 150,
+              "min_child_weight": 1,
+              "max_depth": 5,
+              "learning_rate": 0.03,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.49241585008721156,
+            "std_cv_log_loss": 0.03657670898652366
+          },
+          {
+            "draw": 21,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 5.0,
+              "n_estimators": 200,
+              "min_child_weight": 3,
+              "max_depth": 3,
+              "learning_rate": 0.05,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.48204012057114587,
+            "std_cv_log_loss": 0.029210881093913125
+          },
+          {
+            "draw": 22,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 0.5,
+              "n_estimators": 150,
+              "min_child_weight": 1,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "colsample_bytree": 0.85
+            },
+            "mean_cv_log_loss": 0.5139981901507117,
+            "std_cv_log_loss": 0.039075001331833226
+          },
+          {
+            "draw": 23,
+            "parameters": {
+              "subsample": 1.0,
+              "reg_lambda": 1.0,
+              "n_estimators": 150,
+              "min_child_weight": 5,
+              "max_depth": 5,
+              "learning_rate": 0.1,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.5251379703076038,
+            "std_cv_log_loss": 0.018909642682564617
+          },
+          {
+            "draw": 24,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 1.0,
+              "n_estimators": 150,
+              "min_child_weight": 1,
+              "max_depth": 3,
+              "learning_rate": 0.05,
+              "colsample_bytree": 0.85
+            },
+            "mean_cv_log_loss": 0.47127839573162317,
+            "std_cv_log_loss": 0.04148373447850886
+          },
+          {
+            "draw": 25,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 0.5,
+              "n_estimators": 50,
+              "min_child_weight": 5,
+              "max_depth": 2,
+              "learning_rate": 0.1,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.46860388356476984,
+            "std_cv_log_loss": 0.038553772249751546
+          }
+        ],
+        "n_iter": 25,
+        "folds": 5,
+        "scoring": "neg_log_loss"
+      }
+    },
+    "69/31": {
+      "Random Forest": {
+        "best_parameters": {
+          "n_estimators": 200,
+          "min_samples_leaf": 1,
+          "max_samples": 0.85,
+          "max_features": 0.7,
+          "max_depth": 4
+        },
+        "best_mean_cv_log_loss": 0.4614406402259882,
+        "draws": [
+          {
+            "draw": 1,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 2,
+              "max_samples": 1.0,
+              "max_features": "sqrt",
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.4698539947590129,
+            "std_cv_log_loss": 0.03410943089910004
+          },
+          {
+            "draw": 2,
+            "parameters": {
+              "n_estimators": 200,
+              "min_samples_leaf": 2,
+              "max_samples": 1.0,
+              "max_features": 1.0,
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.48325923471184734,
+            "std_cv_log_loss": 0.030907173514973144
+          },
+          {
+            "draw": 3,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 1,
+              "max_samples": null,
+              "max_features": "sqrt",
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.46869387806074386,
+            "std_cv_log_loss": 0.03510210349555197
+          },
+          {
+            "draw": 4,
+            "parameters": {
+              "n_estimators": 200,
+              "min_samples_leaf": 1,
+              "max_samples": 0.85,
+              "max_features": 1.0,
+              "max_depth": 4
+            },
+            "mean_cv_log_loss": 0.46766810131403913,
+            "std_cv_log_loss": 0.030029451650560215
+          },
+          {
+            "draw": 5,
+            "parameters": {
+              "n_estimators": 50,
+              "min_samples_leaf": 4,
+              "max_samples": 0.85,
+              "max_features": 1.0,
+              "max_depth": 4
+            },
+            "mean_cv_log_loss": 0.46749101691621053,
+            "std_cv_log_loss": 0.02485457980879424
+          },
+          {
+            "draw": 6,
+            "parameters": {
+              "n_estimators": 200,
+              "min_samples_leaf": 1,
+              "max_samples": 0.85,
+              "max_features": 0.7,
+              "max_depth": 4
+            },
+            "mean_cv_log_loss": 0.4614406402259882,
+            "std_cv_log_loss": 0.024934088633280404
+          },
+          {
+            "draw": 7,
+            "parameters": {
+              "n_estimators": 50,
+              "min_samples_leaf": 4,
+              "max_samples": 0.7,
+              "max_features": 1.0,
+              "max_depth": 8
+            },
+            "mean_cv_log_loss": 0.4763432005559093,
+            "std_cv_log_loss": 0.028553164147209507
+          },
+          {
+            "draw": 8,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 1,
+              "max_samples": 0.7,
+              "max_features": 1.0,
+              "max_depth": null
+            },
+            "mean_cv_log_loss": 0.48842636595991584,
+            "std_cv_log_loss": 0.03616968219530445
+          },
+          {
+            "draw": 9,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 1,
+              "max_samples": 1.0,
+              "max_features": "sqrt",
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.46869387806074386,
+            "std_cv_log_loss": 0.03510210349555197
+          },
+          {
+            "draw": 10,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 1,
+              "max_samples": 0.85,
+              "max_features": 0.7,
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.4920368849309855,
+            "std_cv_log_loss": 0.029494279041691624
+          },
+          {
+            "draw": 11,
+            "parameters": {
+              "n_estimators": 150,
+              "min_samples_leaf": 4,
+              "max_samples": 0.85,
+              "max_features": 1.0,
+              "max_depth": 4
+            },
+            "mean_cv_log_loss": 0.467067144249001,
+            "std_cv_log_loss": 0.02863724256390938
+          },
+          {
+            "draw": 12,
+            "parameters": {
+              "n_estimators": 150,
+              "min_samples_leaf": 2,
+              "max_samples": null,
+              "max_features": 1.0,
+              "max_depth": 4
+            },
+            "mean_cv_log_loss": 0.4729544778308269,
+            "std_cv_log_loss": 0.029856882233381277
+          },
+          {
+            "draw": 13,
+            "parameters": {
+              "n_estimators": 50,
+              "min_samples_leaf": 1,
+              "max_samples": 1.0,
+              "max_features": 0.7,
+              "max_depth": 8
+            },
+            "mean_cv_log_loss": 0.49694488764418365,
+            "std_cv_log_loss": 0.04607867063602474
+          },
+          {
+            "draw": 14,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 2,
+              "max_samples": 1.0,
+              "max_features": 1.0,
+              "max_depth": 8
+            },
+            "mean_cv_log_loss": 0.4864705225616415,
+            "std_cv_log_loss": 0.035570163496124865
+          },
+          {
+            "draw": 15,
+            "parameters": {
+              "n_estimators": 200,
+              "min_samples_leaf": 2,
+              "max_samples": 0.7,
+              "max_features": "sqrt",
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.4659363871356789,
+            "std_cv_log_loss": 0.02628261437212578
+          },
+          {
+            "draw": 16,
+            "parameters": {
+              "n_estimators": 50,
+              "min_samples_leaf": 2,
+              "max_samples": null,
+              "max_features": 0.7,
+              "max_depth": 8
+            },
+            "mean_cv_log_loss": 0.48608423875549994,
+            "std_cv_log_loss": 0.03371487682058544
+          },
+          {
+            "draw": 17,
+            "parameters": {
+              "n_estimators": 200,
+              "min_samples_leaf": 2,
+              "max_samples": 0.85,
+              "max_features": 1.0,
+              "max_depth": 8
+            },
+            "mean_cv_log_loss": 0.48062278549167575,
+            "std_cv_log_loss": 0.03154183313719434
+          },
+          {
+            "draw": 18,
+            "parameters": {
+              "n_estimators": 200,
+              "min_samples_leaf": 4,
+              "max_samples": null,
+              "max_features": "sqrt",
+              "max_depth": 8
+            },
+            "mean_cv_log_loss": 0.4657211123134051,
+            "std_cv_log_loss": 0.025693310844103853
+          },
+          {
+            "draw": 19,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 2,
+              "max_samples": 0.85,
+              "max_features": "sqrt",
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.4698625129759943,
+            "std_cv_log_loss": 0.02876185300129671
+          },
+          {
+            "draw": 20,
+            "parameters": {
+              "n_estimators": 50,
+              "min_samples_leaf": 2,
+              "max_samples": 0.7,
+              "max_features": "sqrt",
+              "max_depth": 4
+            },
+            "mean_cv_log_loss": 0.476868271401574,
+            "std_cv_log_loss": 0.02009173815961185
+          },
+          {
+            "draw": 21,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 4,
+              "max_samples": null,
+              "max_features": "sqrt",
+              "max_depth": 12
+            },
+            "mean_cv_log_loss": 0.4719107253688084,
+            "std_cv_log_loss": 0.02258916298329301
+          },
+          {
+            "draw": 22,
+            "parameters": {
+              "n_estimators": 200,
+              "min_samples_leaf": 1,
+              "max_samples": null,
+              "max_features": 1.0,
+              "max_depth": 6
+            },
+            "mean_cv_log_loss": 0.47813298075868865,
+            "std_cv_log_loss": 0.026056996315702147
+          },
+          {
+            "draw": 23,
+            "parameters": {
+              "n_estimators": 50,
+              "min_samples_leaf": 1,
+              "max_samples": 0.85,
+              "max_features": 1.0,
+              "max_depth": 6
+            },
+            "mean_cv_log_loss": 0.48244256478348735,
+            "std_cv_log_loss": 0.03372212864275128
+          },
+          {
+            "draw": 24,
+            "parameters": {
+              "n_estimators": 50,
+              "min_samples_leaf": 4,
+              "max_samples": 0.85,
+              "max_features": "sqrt",
+              "max_depth": 6
+            },
+            "mean_cv_log_loss": 0.47473966864197337,
+            "std_cv_log_loss": 0.027857112956245454
+          },
+          {
+            "draw": 25,
+            "parameters": {
+              "n_estimators": 100,
+              "min_samples_leaf": 2,
+              "max_samples": 1.0,
+              "max_features": "sqrt",
+              "max_depth": 6
+            },
+            "mean_cv_log_loss": 0.4649805937746323,
+            "std_cv_log_loss": 0.02651141612785997
+          }
+        ],
+        "n_iter": 25,
+        "folds": 5,
+        "scoring": "neg_log_loss"
+      },
+      "XGBoost": {
+        "best_parameters": {
+          "subsample": 0.85,
+          "reg_lambda": 0.5,
+          "n_estimators": 100,
+          "min_child_weight": 3,
+          "max_depth": 2,
+          "learning_rate": 0.05,
+          "colsample_bytree": 1.0
+        },
+        "best_mean_cv_log_loss": 0.45542049960197223,
+        "draws": [
+          {
+            "draw": 1,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 0.5,
+              "n_estimators": 100,
+              "min_child_weight": 3,
+              "max_depth": 2,
+              "learning_rate": 0.05,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.45542049960197223,
+            "std_cv_log_loss": 0.02598019614439718
+          },
+          {
+            "draw": 2,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 3.0,
+              "n_estimators": 200,
+              "min_child_weight": 1,
+              "max_depth": 3,
+              "learning_rate": 0.2,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.6073070053675751,
+            "std_cv_log_loss": 0.0820247295047462
+          },
+          {
+            "draw": 3,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 3.0,
+              "n_estimators": 150,
+              "min_child_weight": 1,
+              "max_depth": 5,
+              "learning_rate": 0.1,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.5502225813048367,
+            "std_cv_log_loss": 0.03194699909635728
+          },
+          {
+            "draw": 4,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 3.0,
+              "n_estimators": 200,
+              "min_child_weight": 3,
+              "max_depth": 3,
+              "learning_rate": 0.05,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.4950305178561307,
+            "std_cv_log_loss": 0.03503445528620084
+          },
+          {
+            "draw": 5,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 0.5,
+              "n_estimators": 150,
+              "min_child_weight": 3,
+              "max_depth": 3,
+              "learning_rate": 0.1,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.5469063207790893,
+            "std_cv_log_loss": 0.04762254187613564
+          },
+          {
+            "draw": 6,
+            "parameters": {
+              "subsample": 1.0,
+              "reg_lambda": 5.0,
+              "n_estimators": 100,
+              "min_child_weight": 1,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "colsample_bytree": 0.85
+            },
+            "mean_cv_log_loss": 0.47616695275958626,
+            "std_cv_log_loss": 0.03709004664282836
+          },
+          {
+            "draw": 7,
+            "parameters": {
+              "subsample": 1.0,
+              "reg_lambda": 5.0,
+              "n_estimators": 200,
+              "min_child_weight": 3,
+              "max_depth": 3,
+              "learning_rate": 0.05,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.4727182384998002,
+            "std_cv_log_loss": 0.03527328990173851
+          },
+          {
+            "draw": 8,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 3.0,
+              "n_estimators": 200,
+              "min_child_weight": 3,
+              "max_depth": 4,
+              "learning_rate": 0.1,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.5412269098213649,
+            "std_cv_log_loss": 0.056569516111217216
+          },
+          {
+            "draw": 9,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 3.0,
+              "n_estimators": 100,
+              "min_child_weight": 3,
+              "max_depth": 5,
+              "learning_rate": 0.1,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.4935642529375997,
+            "std_cv_log_loss": 0.04325428758712894
+          },
+          {
+            "draw": 10,
+            "parameters": {
+              "subsample": 1.0,
+              "reg_lambda": 5.0,
+              "n_estimators": 100,
+              "min_child_weight": 5,
+              "max_depth": 5,
+              "learning_rate": 0.1,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.5081428547358163,
+            "std_cv_log_loss": 0.041896484876818005
+          },
+          {
+            "draw": 11,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 5.0,
+              "n_estimators": 150,
+              "min_child_weight": 5,
+              "max_depth": 4,
+              "learning_rate": 0.03,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.47068459436453775,
+            "std_cv_log_loss": 0.02282518980448525
+          },
+          {
+            "draw": 12,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 5.0,
+              "n_estimators": 50,
+              "min_child_weight": 3,
+              "max_depth": 5,
+              "learning_rate": 0.2,
+              "colsample_bytree": 0.85
+            },
+            "mean_cv_log_loss": 0.4922159833436954,
+            "std_cv_log_loss": 0.04090557019172673
+          },
+          {
+            "draw": 13,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 1.0,
+              "n_estimators": 100,
+              "min_child_weight": 1,
+              "max_depth": 3,
+              "learning_rate": 0.1,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.5061509608829035,
+            "std_cv_log_loss": 0.039050253094015705
+          },
+          {
+            "draw": 14,
+            "parameters": {
+              "subsample": 1.0,
+              "reg_lambda": 1.0,
+              "n_estimators": 50,
+              "min_child_weight": 3,
+              "max_depth": 4,
+              "learning_rate": 0.1,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.4804096078455644,
+            "std_cv_log_loss": 0.029490067661148325
+          },
+          {
+            "draw": 15,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 0.5,
+              "n_estimators": 100,
+              "min_child_weight": 5,
+              "max_depth": 5,
+              "learning_rate": 0.2,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.5771840660365566,
+            "std_cv_log_loss": 0.06272840271608367
+          },
+          {
+            "draw": 16,
+            "parameters": {
+              "subsample": 1.0,
+              "reg_lambda": 5.0,
+              "n_estimators": 150,
+              "min_child_weight": 1,
+              "max_depth": 3,
+              "learning_rate": 0.03,
+              "colsample_bytree": 0.85
+            },
+            "mean_cv_log_loss": 0.46732271740797404,
+            "std_cv_log_loss": 0.025007461686163017
+          },
+          {
+            "draw": 17,
+            "parameters": {
+              "subsample": 1.0,
+              "reg_lambda": 5.0,
+              "n_estimators": 50,
+              "min_child_weight": 5,
+              "max_depth": 4,
+              "learning_rate": 0.1,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.4754019541995539,
+            "std_cv_log_loss": 0.020150329203870845
+          },
+          {
+            "draw": 18,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 3.0,
+              "n_estimators": 100,
+              "min_child_weight": 1,
+              "max_depth": 2,
+              "learning_rate": 0.2,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.49428574228216515,
+            "std_cv_log_loss": 0.04832133782122258
+          },
+          {
+            "draw": 19,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 5.0,
+              "n_estimators": 50,
+              "min_child_weight": 1,
+              "max_depth": 3,
+              "learning_rate": 0.03,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.5113492259516903,
+            "std_cv_log_loss": 0.015633715138452294
+          },
+          {
+            "draw": 20,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 0.5,
+              "n_estimators": 150,
+              "min_child_weight": 1,
+              "max_depth": 5,
+              "learning_rate": 0.03,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.4889793900357489,
+            "std_cv_log_loss": 0.034680695085544166
+          },
+          {
+            "draw": 21,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 5.0,
+              "n_estimators": 200,
+              "min_child_weight": 3,
+              "max_depth": 3,
+              "learning_rate": 0.05,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.4860545228974239,
+            "std_cv_log_loss": 0.03800629446135223
+          },
+          {
+            "draw": 22,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 0.5,
+              "n_estimators": 150,
+              "min_child_weight": 1,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "colsample_bytree": 0.85
+            },
+            "mean_cv_log_loss": 0.5066382465159724,
+            "std_cv_log_loss": 0.04706261572253903
+          },
+          {
+            "draw": 23,
+            "parameters": {
+              "subsample": 1.0,
+              "reg_lambda": 1.0,
+              "n_estimators": 150,
+              "min_child_weight": 5,
+              "max_depth": 5,
+              "learning_rate": 0.1,
+              "colsample_bytree": 0.7
+            },
+            "mean_cv_log_loss": 0.5429196113365782,
+            "std_cv_log_loss": 0.04248933838990877
+          },
+          {
+            "draw": 24,
+            "parameters": {
+              "subsample": 0.7,
+              "reg_lambda": 1.0,
+              "n_estimators": 150,
+              "min_child_weight": 1,
+              "max_depth": 3,
+              "learning_rate": 0.05,
+              "colsample_bytree": 0.85
+            },
+            "mean_cv_log_loss": 0.4855404328277415,
+            "std_cv_log_loss": 0.037750228185302465
+          },
+          {
+            "draw": 25,
+            "parameters": {
+              "subsample": 0.85,
+              "reg_lambda": 0.5,
+              "n_estimators": 50,
+              "min_child_weight": 5,
+              "max_depth": 2,
+              "learning_rate": 0.1,
+              "colsample_bytree": 1.0
+            },
+            "mean_cv_log_loss": 0.45614540948525556,
+            "std_cv_log_loss": 0.03577245803101606
+          }
+        ],
+        "n_iter": 25,
+        "folds": 5,
+        "scoring": "neg_log_loss"
+      }
+    }
+  },
+  "fits": [
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "default",
+      "scores": {
+        "pr_auc": 0.6275090719279317,
+        "roc_auc": 0.7744637084925067,
+        "accuracy": 0.7016129032258065,
+        "precision": 0.5526315789473685,
+        "recall": 0.5121951219512195,
+        "f1": 0.5316455696202531,
+        "specificity": 0.7951807228915663,
+        "balanced_accuracy": 0.653687922421393,
+        "log_loss": 0.5304570834471242,
+        "brier_score": 0.17995645161290322
+      },
+      "confusion_counts": {
+        "true_negative": 66,
+        "false_positive": 17,
+        "false_negative": 20,
+        "true_positive": 21
+      },
+      "fit_rows": 545,
+      "test_rows": 124,
+      "resolved_settings": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 733,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "preprocessing_settings": {
+        "masking_and_flags": "Age < 18 or > 100; zero BMI, Insulin, SkinThickness, BloodPressure, Glucose; flags appended before filling",
+        "median_imputer": {
+          "add_indicator": false,
+          "copy": true,
+          "fill_value": null,
+          "keep_empty_features": false,
+          "missing_values": null,
+          "strategy": "median"
+        },
+        "scaler": {
+          "copy": true,
+          "with_mean": true,
+          "with_std": true
+        }
+      },
+      "booster_config": null,
+      "named_importances": {
+        "Pregnancies": 0.08124135497717574,
+        "glucose_level (mg/dL)": 0.2721171456121908,
+        "Blood Pressure": 0.07492818803604039,
+        "SKIN_THICKNESS": 0.06767584682450752,
+        "Insulin (mu U/ml)": 0.07375759188580049,
+        "BMI": 0.1431920691617763,
+        "Diabetes_Pedigree_Func": 0.10943903973907787,
+        "Age": 0.13205794473530902,
+        "Pregnancies [was missing]": 0.005240642120488827,
+        "glucose_level (mg/dL) [was missing]": 0.005864270267380433,
+        "Blood Pressure [was missing]": 0.00625041361218552,
+        "SKIN_THICKNESS [was missing]": 0.014199545136567786,
+        "Insulin (mu U/ml) [was missing]": 0.01144483834553579,
+        "BMI [was missing]": 0.0025911095459636626,
+        "Diabetes_Pedigree_Func [was missing]": 0.0,
+        "Age [was missing]": 0.0
+      },
+      "tuned_parameters": null
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "tuned",
+      "scores": {
+        "pr_auc": 0.6080454736172668,
+        "roc_auc": 0.77314134587129,
+        "accuracy": 0.717741935483871,
+        "precision": 0.5882352941176471,
+        "recall": 0.4878048780487805,
+        "f1": 0.5333333333333333,
+        "specificity": 0.8313253012048193,
+        "balanced_accuracy": 0.6595650896267999,
+        "log_loss": 0.5330183034110644,
+        "brier_score": 0.17820104051968572
+      },
+      "confusion_counts": {
+        "true_negative": 69,
+        "false_positive": 14,
+        "false_negative": 21,
+        "true_positive": 20
+      },
+      "fit_rows": 545,
+      "test_rows": 124,
+      "resolved_settings": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 4,
+        "max_features": 1.0,
+        "max_leaf_nodes": null,
+        "max_samples": 0.85,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 4,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 150,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 733,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "preprocessing_settings": {
+        "masking_and_flags": "Age < 18 or > 100; zero BMI, Insulin, SkinThickness, BloodPressure, Glucose; flags appended before filling",
+        "median_imputer": {
+          "add_indicator": false,
+          "copy": true,
+          "fill_value": null,
+          "keep_empty_features": false,
+          "missing_values": null,
+          "strategy": "median"
+        },
+        "scaler": {
+          "copy": true,
+          "with_mean": true,
+          "with_std": true
+        }
+      },
+      "booster_config": null,
+      "named_importances": {
+        "Pregnancies": 0.05761966013011316,
+        "glucose_level (mg/dL)": 0.569188074389964,
+        "Blood Pressure": 0.013222984560809914,
+        "SKIN_THICKNESS": 0.02086217307267805,
+        "Insulin (mu U/ml)": 0.02900203753293984,
+        "BMI": 0.12233478682895986,
+        "Diabetes_Pedigree_Func": 0.05473981686869431,
+        "Age": 0.11975761334702728,
+        "Pregnancies [was missing]": 0.0,
+        "glucose_level (mg/dL) [was missing]": 1.9953780719593128e-05,
+        "Blood Pressure [was missing]": 0.0,
+        "SKIN_THICKNESS [was missing]": 0.006902253341890418,
+        "Insulin (mu U/ml) [was missing]": 0.006350646146203679,
+        "BMI [was missing]": 0.0,
+        "Diabetes_Pedigree_Func [was missing]": 0.0,
+        "Age [was missing]": 0.0
+      },
+      "tuned_parameters": {
+        "n_estimators": 150,
+        "min_samples_leaf": 4,
+        "max_samples": 0.85,
+        "max_features": 1.0,
+        "max_depth": 4
+      }
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "default",
+      "scores": {
+        "pr_auc": 0.5665970562945636,
+        "roc_auc": 0.7317073170731708,
+        "accuracy": 0.7016129032258065,
+        "precision": 0.55,
+        "recall": 0.5365853658536586,
+        "f1": 0.5432098765432098,
+        "specificity": 0.7831325301204819,
+        "balanced_accuracy": 0.6598589479870702,
+        "log_loss": 0.9211578225432209,
+        "brier_score": 0.25524425506591797
+      },
+      "confusion_counts": {
+        "true_negative": 65,
+        "false_positive": 18,
+        "false_negative": 19,
+        "true_positive": 22
+      },
+      "fit_rows": 545,
+      "test_rows": 124,
+      "resolved_settings": {
+        "objective": "binary:logistic",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": null,
+        "device": null,
+        "early_stopping_rounds": null,
+        "enable_categorical": false,
+        "eval_metric": "logloss",
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": null,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": null,
+        "max_leaves": null,
+        "min_child_weight": null,
+        "missing": null,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": null,
+        "n_jobs": 1,
+        "num_parallel_tree": null,
+        "random_state": 733,
+        "reg_alpha": null,
+        "reg_lambda": null,
+        "sampling_method": null,
+        "scale_pos_weight": 1.0,
+        "subsample": null,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": null
+      },
+      "preprocessing_settings": {
+        "masking_and_flags": "Age < 18 or > 100; zero BMI, Insulin, SkinThickness, BloodPressure, Glucose; flags appended before filling",
+        "median_imputer": {
+          "add_indicator": false,
+          "copy": true,
+          "fill_value": null,
+          "keep_empty_features": false,
+          "missing_values": null,
+          "strategy": "median"
+        },
+        "scaler": {
+          "copy": true,
+          "with_mean": true,
+          "with_std": true
+        }
+      },
+      "booster_config": {
+        "learner": {
+          "generic_param": {
+            "device": "cpu",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "1",
+            "nthread": "1",
+            "random_state": "733",
+            "seed": "733",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "gbtree_model_param": {
+              "num_parallel_tree": "1",
+              "num_trees": "100"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "hist",
+              "updater": "grow_quantile_histmaker",
+              "updater_seq": "grow_quantile_histmaker"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "cache_opt": "1",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "1",
+              "colsample_bytree": "1",
+              "eta": "0.300000012",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "1",
+              "learning_rate": "0.300000012",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "6",
+              "max_leaves": "0",
+              "min_child_weight": "1",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "1",
+              "sampling_method": "uniform",
+              "sketch_ratio": "2",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "1"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "extmem_single_page": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_quantile_histmaker"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[3.376147E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "16",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          1,
+          2
+        ]
+      },
+      "named_importances": {
+        "Pregnancies": 0.07400550693273544,
+        "glucose_level (mg/dL)": 0.17300528287887573,
+        "Blood Pressure": 0.053447425365448,
+        "SKIN_THICKNESS": 0.05302407220005989,
+        "Insulin (mu U/ml)": 0.09455450624227524,
+        "BMI": 0.07472516596317291,
+        "Diabetes_Pedigree_Func": 0.06254885345697403,
+        "Age": 0.10520908236503601,
+        "Pregnancies [was missing]": 0.0,
+        "glucose_level (mg/dL) [was missing]": 0.0,
+        "Blood Pressure [was missing]": 0.08272641897201538,
+        "SKIN_THICKNESS [was missing]": 0.1698063611984253,
+        "Insulin (mu U/ml) [was missing]": 0.056947384029626846,
+        "BMI [was missing]": 0.0,
+        "Diabetes_Pedigree_Func [was missing]": 0.0,
+        "Age [was missing]": 0.0
+      },
+      "tuned_parameters": null
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "tuned",
+      "scores": {
+        "pr_auc": 0.6569127381101965,
+        "roc_auc": 0.7937114310902146,
+        "accuracy": 0.7338709677419355,
+        "precision": 0.6052631578947368,
+        "recall": 0.5609756097560976,
+        "f1": 0.5822784810126582,
+        "specificity": 0.8192771084337349,
+        "balanced_accuracy": 0.6901263590949163,
+        "log_loss": 0.5092352872429838,
+        "brier_score": 0.17055636644363403
+      },
+      "confusion_counts": {
+        "true_negative": 68,
+        "false_positive": 15,
+        "false_negative": 18,
+        "true_positive": 23
+      },
+      "fit_rows": 545,
+      "test_rows": 124,
+      "resolved_settings": {
+        "objective": "binary:logistic",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": 1.0,
+        "device": null,
+        "early_stopping_rounds": null,
+        "enable_categorical": false,
+        "eval_metric": "logloss",
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.05,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 2,
+        "max_leaves": null,
+        "min_child_weight": 3,
+        "missing": null,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "num_parallel_tree": null,
+        "random_state": 733,
+        "reg_alpha": null,
+        "reg_lambda": 0.5,
+        "sampling_method": null,
+        "scale_pos_weight": 1.0,
+        "subsample": 0.85,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": null
+      },
+      "preprocessing_settings": {
+        "masking_and_flags": "Age < 18 or > 100; zero BMI, Insulin, SkinThickness, BloodPressure, Glucose; flags appended before filling",
+        "median_imputer": {
+          "add_indicator": false,
+          "copy": true,
+          "fill_value": null,
+          "keep_empty_features": false,
+          "missing_values": null,
+          "strategy": "median"
+        },
+        "scaler": {
+          "copy": true,
+          "with_mean": true,
+          "with_std": true
+        }
+      },
+      "booster_config": {
+        "learner": {
+          "generic_param": {
+            "device": "cpu",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "1",
+            "nthread": "1",
+            "random_state": "733",
+            "seed": "733",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "gbtree_model_param": {
+              "num_parallel_tree": "1",
+              "num_trees": "100"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "hist",
+              "updater": "grow_quantile_histmaker",
+              "updater_seq": "grow_quantile_histmaker"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "cache_opt": "1",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "1",
+              "colsample_bytree": "1",
+              "eta": "0.0500000007",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "0.5",
+              "learning_rate": "0.0500000007",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "2",
+              "max_leaves": "0",
+              "min_child_weight": "3",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "0.5",
+              "sampling_method": "uniform",
+              "sketch_ratio": "2",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "0.850000024"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "extmem_single_page": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_quantile_histmaker"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[3.376147E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "16",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          1,
+          2
+        ]
+      },
+      "named_importances": {
+        "Pregnancies": 0.13137879967689514,
+        "glucose_level (mg/dL)": 0.27375271916389465,
+        "Blood Pressure": 0.026171760633587837,
+        "SKIN_THICKNESS": 0.06343573331832886,
+        "Insulin (mu U/ml)": 0.07398146390914917,
+        "BMI": 0.12262266129255295,
+        "Diabetes_Pedigree_Func": 0.07314050942659378,
+        "Age": 0.1205790564417839,
+        "Pregnancies [was missing]": 0.0,
+        "glucose_level (mg/dL) [was missing]": 0.0,
+        "Blood Pressure [was missing]": 0.0,
+        "SKIN_THICKNESS [was missing]": 0.05993148311972618,
+        "Insulin (mu U/ml) [was missing]": 0.05500584840774536,
+        "BMI [was missing]": 0.0,
+        "Diabetes_Pedigree_Func [was missing]": 0.0,
+        "Age [was missing]": 0.0
+      },
+      "tuned_parameters": {
+        "subsample": 0.85,
+        "reg_lambda": 0.5,
+        "n_estimators": 100,
+        "min_child_weight": 3,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "colsample_bytree": 1.0
+      }
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "default",
+      "scores": {
+        "pr_auc": 0.6239573190579423,
+        "roc_auc": 0.7709256329113924,
+        "accuracy": 0.7364016736401674,
+        "precision": 0.6081081081081081,
+        "recall": 0.569620253164557,
+        "f1": 0.5882352941176471,
+        "specificity": 0.81875,
+        "balanced_accuracy": 0.6941851265822785,
+        "log_loss": 0.5358200918615835,
+        "brier_score": 0.17831673640167364
+      },
+      "confusion_counts": {
+        "true_negative": 131,
+        "false_positive": 29,
+        "false_negative": 34,
+        "true_positive": 45
+      },
+      "fit_rows": 430,
+      "test_rows": 239,
+      "resolved_settings": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 733,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "preprocessing_settings": {
+        "masking_and_flags": "Age < 18 or > 100; zero BMI, Insulin, SkinThickness, BloodPressure, Glucose; flags appended before filling",
+        "median_imputer": {
+          "add_indicator": false,
+          "copy": true,
+          "fill_value": null,
+          "keep_empty_features": false,
+          "missing_values": null,
+          "strategy": "median"
+        },
+        "scaler": {
+          "copy": true,
+          "with_mean": true,
+          "with_std": true
+        }
+      },
+      "booster_config": null,
+      "named_importances": {
+        "Pregnancies": 0.0860460527323836,
+        "glucose_level (mg/dL)": 0.28501170708202145,
+        "Blood Pressure": 0.07419743616706943,
+        "SKIN_THICKNESS": 0.06079145557590704,
+        "Insulin (mu U/ml)": 0.06719307140682372,
+        "BMI": 0.1343575917171435,
+        "Diabetes_Pedigree_Func": 0.11291988750616147,
+        "Age": 0.13474166307519095,
+        "Pregnancies [was missing]": 0.004727347082889673,
+        "glucose_level (mg/dL) [was missing]": 0.004815600458259638,
+        "Blood Pressure [was missing]": 0.00508753044410426,
+        "SKIN_THICKNESS [was missing]": 0.013825928543186863,
+        "Insulin (mu U/ml) [was missing]": 0.012891224735270091,
+        "BMI [was missing]": 0.003393503473588403,
+        "Diabetes_Pedigree_Func [was missing]": 0.0,
+        "Age [was missing]": 0.0
+      },
+      "tuned_parameters": null
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "tuned",
+      "scores": {
+        "pr_auc": 0.629489136410669,
+        "roc_auc": 0.7737341772151899,
+        "accuracy": 0.7615062761506276,
+        "precision": 0.6666666666666666,
+        "recall": 0.5569620253164557,
+        "f1": 0.6068965517241379,
+        "specificity": 0.8625,
+        "balanced_accuracy": 0.7097310126582279,
+        "log_loss": 0.5294090290244919,
+        "brier_score": 0.17651016031821573
+      },
+      "confusion_counts": {
+        "true_negative": 138,
+        "false_positive": 22,
+        "false_negative": 35,
+        "true_positive": 44
+      },
+      "fit_rows": 430,
+      "test_rows": 239,
+      "resolved_settings": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 4,
+        "max_features": 0.7,
+        "max_leaf_nodes": null,
+        "max_samples": 0.85,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 200,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 733,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "preprocessing_settings": {
+        "masking_and_flags": "Age < 18 or > 100; zero BMI, Insulin, SkinThickness, BloodPressure, Glucose; flags appended before filling",
+        "median_imputer": {
+          "add_indicator": false,
+          "copy": true,
+          "fill_value": null,
+          "keep_empty_features": false,
+          "missing_values": null,
+          "strategy": "median"
+        },
+        "scaler": {
+          "copy": true,
+          "with_mean": true,
+          "with_std": true
+        }
+      },
+      "booster_config": null,
+      "named_importances": {
+        "Pregnancies": 0.061416452164736006,
+        "glucose_level (mg/dL)": 0.5093872449603443,
+        "Blood Pressure": 0.019747813652938977,
+        "SKIN_THICKNESS": 0.026653568695606426,
+        "Insulin (mu U/ml)": 0.045609629395086594,
+        "BMI": 0.12661487872016758,
+        "Diabetes_Pedigree_Func": 0.055176358839948064,
+        "Age": 0.14170749390889545,
+        "Pregnancies [was missing]": 0.0032395668159416074,
+        "glucose_level (mg/dL) [was missing]": 0.0001506160779632219,
+        "Blood Pressure [was missing]": 0.000807930112730349,
+        "SKIN_THICKNESS [was missing]": 0.003654894868139084,
+        "Insulin (mu U/ml) [was missing]": 0.005417545234469526,
+        "BMI [was missing]": 0.0004160065530328487,
+        "Diabetes_Pedigree_Func [was missing]": 0.0,
+        "Age [was missing]": 0.0
+      },
+      "tuned_parameters": {
+        "n_estimators": 200,
+        "min_samples_leaf": 1,
+        "max_samples": 0.85,
+        "max_features": 0.7,
+        "max_depth": 4
+      }
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "default",
+      "scores": {
+        "pr_auc": 0.5892760755660115,
+        "roc_auc": 0.7511867088607594,
+        "accuracy": 0.7238493723849372,
+        "precision": 0.5844155844155844,
+        "recall": 0.569620253164557,
+        "f1": 0.5769230769230769,
+        "specificity": 0.8,
+        "balanced_accuracy": 0.6848101265822786,
+        "log_loss": 0.8604723693190346,
+        "brier_score": 0.21966750919818878
+      },
+      "confusion_counts": {
+        "true_negative": 128,
+        "false_positive": 32,
+        "false_negative": 34,
+        "true_positive": 45
+      },
+      "fit_rows": 430,
+      "test_rows": 239,
+      "resolved_settings": {
+        "objective": "binary:logistic",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": null,
+        "device": null,
+        "early_stopping_rounds": null,
+        "enable_categorical": false,
+        "eval_metric": "logloss",
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": null,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": null,
+        "max_leaves": null,
+        "min_child_weight": null,
+        "missing": null,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": null,
+        "n_jobs": 1,
+        "num_parallel_tree": null,
+        "random_state": 733,
+        "reg_alpha": null,
+        "reg_lambda": null,
+        "sampling_method": null,
+        "scale_pos_weight": 1.0,
+        "subsample": null,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": null
+      },
+      "preprocessing_settings": {
+        "masking_and_flags": "Age < 18 or > 100; zero BMI, Insulin, SkinThickness, BloodPressure, Glucose; flags appended before filling",
+        "median_imputer": {
+          "add_indicator": false,
+          "copy": true,
+          "fill_value": null,
+          "keep_empty_features": false,
+          "missing_values": null,
+          "strategy": "median"
+        },
+        "scaler": {
+          "copy": true,
+          "with_mean": true,
+          "with_std": true
+        }
+      },
+      "booster_config": {
+        "learner": {
+          "generic_param": {
+            "device": "cpu",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "1",
+            "nthread": "1",
+            "random_state": "733",
+            "seed": "733",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "gbtree_model_param": {
+              "num_parallel_tree": "1",
+              "num_trees": "100"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "hist",
+              "updater": "grow_quantile_histmaker",
+              "updater_seq": "grow_quantile_histmaker"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "cache_opt": "1",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "1",
+              "colsample_bytree": "1",
+              "eta": "0.300000012",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "1",
+              "learning_rate": "0.300000012",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "6",
+              "max_leaves": "0",
+              "min_child_weight": "1",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "1",
+              "sampling_method": "uniform",
+              "sketch_ratio": "2",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "1"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "extmem_single_page": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_quantile_histmaker"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[3.3953488E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "16",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          1,
+          2
+        ]
+      },
+      "named_importances": {
+        "Pregnancies": 0.1014782190322876,
+        "glucose_level (mg/dL)": 0.23519136011600494,
+        "Blood Pressure": 0.05553698539733887,
+        "SKIN_THICKNESS": 0.060072340071201324,
+        "Insulin (mu U/ml)": 0.09715311229228973,
+        "BMI": 0.0698573887348175,
+        "Diabetes_Pedigree_Func": 0.0746140331029892,
+        "Age": 0.1108631119132042,
+        "Pregnancies [was missing]": 0.0,
+        "glucose_level (mg/dL) [was missing]": 0.0,
+        "Blood Pressure [was missing]": 0.04760617017745972,
+        "SKIN_THICKNESS [was missing]": 0.07304604351520538,
+        "Insulin (mu U/ml) [was missing]": 0.07458127290010452,
+        "BMI [was missing]": 0.0,
+        "Diabetes_Pedigree_Func [was missing]": 0.0,
+        "Age [was missing]": 0.0
+      },
+      "tuned_parameters": null
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "tuned",
+      "scores": {
+        "pr_auc": 0.6547798961803354,
+        "roc_auc": 0.7984177215189874,
+        "accuracy": 0.7405857740585774,
+        "precision": 0.6164383561643836,
+        "recall": 0.569620253164557,
+        "f1": 0.5921052631578947,
+        "specificity": 0.825,
+        "balanced_accuracy": 0.6973101265822785,
+        "log_loss": 0.5096806939868157,
+        "brier_score": 0.17049573361873627
+      },
+      "confusion_counts": {
+        "true_negative": 132,
+        "false_positive": 28,
+        "false_negative": 34,
+        "true_positive": 45
+      },
+      "fit_rows": 430,
+      "test_rows": 239,
+      "resolved_settings": {
+        "objective": "binary:logistic",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": 1.0,
+        "device": null,
+        "early_stopping_rounds": null,
+        "enable_categorical": false,
+        "eval_metric": "logloss",
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.05,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 2,
+        "max_leaves": null,
+        "min_child_weight": 3,
+        "missing": null,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "num_parallel_tree": null,
+        "random_state": 733,
+        "reg_alpha": null,
+        "reg_lambda": 0.5,
+        "sampling_method": null,
+        "scale_pos_weight": 1.0,
+        "subsample": 0.85,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": null
+      },
+      "preprocessing_settings": {
+        "masking_and_flags": "Age < 18 or > 100; zero BMI, Insulin, SkinThickness, BloodPressure, Glucose; flags appended before filling",
+        "median_imputer": {
+          "add_indicator": false,
+          "copy": true,
+          "fill_value": null,
+          "keep_empty_features": false,
+          "missing_values": null,
+          "strategy": "median"
+        },
+        "scaler": {
+          "copy": true,
+          "with_mean": true,
+          "with_std": true
+        }
+      },
+      "booster_config": {
+        "learner": {
+          "generic_param": {
+            "device": "cpu",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "1",
+            "nthread": "1",
+            "random_state": "733",
+            "seed": "733",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "gbtree_model_param": {
+              "num_parallel_tree": "1",
+              "num_trees": "100"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "hist",
+              "updater": "grow_quantile_histmaker",
+              "updater_seq": "grow_quantile_histmaker"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "cache_opt": "1",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "1",
+              "colsample_bytree": "1",
+              "eta": "0.0500000007",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "0.5",
+              "learning_rate": "0.0500000007",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "2",
+              "max_leaves": "0",
+              "min_child_weight": "3",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "0.5",
+              "sampling_method": "uniform",
+              "sketch_ratio": "2",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "0.850000024"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "extmem_single_page": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_quantile_histmaker"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[3.3953488E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "16",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          1,
+          2
+        ]
+      },
+      "named_importances": {
+        "Pregnancies": 0.10380562394857407,
+        "glucose_level (mg/dL)": 0.2588792145252228,
+        "Blood Pressure": 0.022882547229528427,
+        "SKIN_THICKNESS": 0.06022590771317482,
+        "Insulin (mu U/ml)": 0.06483237445354462,
+        "BMI": 0.1085362583398819,
+        "Diabetes_Pedigree_Func": 0.08108635991811752,
+        "Age": 0.11226445436477661,
+        "Pregnancies [was missing]": 0.0,
+        "glucose_level (mg/dL) [was missing]": 0.0,
+        "Blood Pressure [was missing]": 0.05137254670262337,
+        "SKIN_THICKNESS [was missing]": 0.10467603802680969,
+        "Insulin (mu U/ml) [was missing]": 0.031438589096069336,
+        "BMI [was missing]": 0.0,
+        "Diabetes_Pedigree_Func [was missing]": 0.0,
+        "Age [was missing]": 0.0
+      },
+      "tuned_parameters": {
+        "subsample": 0.85,
+        "reg_lambda": 0.5,
+        "n_estimators": 100,
+        "min_child_weight": 3,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "colsample_bytree": 1.0
+      }
+    }
+  ],
+  "age_errors": [
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "18\u201329",
+      "n": 64,
+      "errors": 10,
+      "error_rate": 0.15625
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "30\u201339",
+      "n": 24,
+      "errors": 11,
+      "error_rate": 0.4583333333333333
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "40\u201349",
+      "n": 21,
+      "errors": 8,
+      "error_rate": 0.38095238095238093
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "50\u201359",
+      "n": 11,
+      "errors": 5,
+      "error_rate": 0.45454545454545453
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "60\u201369",
+      "n": 2,
+      "errors": 1,
+      "error_rate": 0.5
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "70\u201379",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "80\u201389",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "90\u2013100",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "Missing / Out of range",
+      "n": 2,
+      "errors": 2,
+      "error_rate": 1.0
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "18\u201329",
+      "n": 64,
+      "errors": 9,
+      "error_rate": 0.140625
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "30\u201339",
+      "n": 24,
+      "errors": 11,
+      "error_rate": 0.4583333333333333
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "40\u201349",
+      "n": 21,
+      "errors": 8,
+      "error_rate": 0.38095238095238093
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "50\u201359",
+      "n": 11,
+      "errors": 5,
+      "error_rate": 0.45454545454545453
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "60\u201369",
+      "n": 2,
+      "errors": 1,
+      "error_rate": 0.5
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "70\u201379",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "80\u201389",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "90\u2013100",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "Random Forest",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "Missing / Out of range",
+      "n": 2,
+      "errors": 1,
+      "error_rate": 0.5
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "18\u201329",
+      "n": 64,
+      "errors": 11,
+      "error_rate": 0.171875
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "30\u201339",
+      "n": 24,
+      "errors": 9,
+      "error_rate": 0.375
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "40\u201349",
+      "n": 21,
+      "errors": 9,
+      "error_rate": 0.42857142857142855
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "50\u201359",
+      "n": 11,
+      "errors": 6,
+      "error_rate": 0.5454545454545454
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "60\u201369",
+      "n": 2,
+      "errors": 0,
+      "error_rate": 0.0
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "70\u201379",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "80\u201389",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "90\u2013100",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "default",
+      "age_group": "Missing / Out of range",
+      "n": 2,
+      "errors": 2,
+      "error_rate": 1.0
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "18\u201329",
+      "n": 64,
+      "errors": 8,
+      "error_rate": 0.125
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "30\u201339",
+      "n": 24,
+      "errors": 9,
+      "error_rate": 0.375
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "40\u201349",
+      "n": 21,
+      "errors": 8,
+      "error_rate": 0.38095238095238093
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "50\u201359",
+      "n": 11,
+      "errors": 5,
+      "error_rate": 0.45454545454545453
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "60\u201369",
+      "n": 2,
+      "errors": 1,
+      "error_rate": 0.5
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "70\u201379",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "80\u201389",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "90\u2013100",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "XGBoost",
+      "cut": "84/16",
+      "fit": "tuned",
+      "age_group": "Missing / Out of range",
+      "n": 2,
+      "errors": 2,
+      "error_rate": 1.0
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "18\u201329",
+      "n": 119,
+      "errors": 20,
+      "error_rate": 0.16806722689075632
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "30\u201339",
+      "n": 51,
+      "errors": 17,
+      "error_rate": 0.3333333333333333
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "40\u201349",
+      "n": 40,
+      "errors": 16,
+      "error_rate": 0.4
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "50\u201359",
+      "n": 21,
+      "errors": 6,
+      "error_rate": 0.2857142857142857
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "60\u201369",
+      "n": 6,
+      "errors": 2,
+      "error_rate": 0.3333333333333333
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "70\u201379",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "80\u201389",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "90\u2013100",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "Missing / Out of range",
+      "n": 2,
+      "errors": 2,
+      "error_rate": 1.0
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "18\u201329",
+      "n": 119,
+      "errors": 15,
+      "error_rate": 0.12605042016806722
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "30\u201339",
+      "n": 51,
+      "errors": 18,
+      "error_rate": 0.35294117647058826
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "40\u201349",
+      "n": 40,
+      "errors": 16,
+      "error_rate": 0.4
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "50\u201359",
+      "n": 21,
+      "errors": 6,
+      "error_rate": 0.2857142857142857
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "60\u201369",
+      "n": 6,
+      "errors": 1,
+      "error_rate": 0.16666666666666666
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "70\u201379",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "80\u201389",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "90\u2013100",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "Random Forest",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "Missing / Out of range",
+      "n": 2,
+      "errors": 1,
+      "error_rate": 0.5
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "18\u201329",
+      "n": 119,
+      "errors": 23,
+      "error_rate": 0.19327731092436976
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "30\u201339",
+      "n": 51,
+      "errors": 14,
+      "error_rate": 0.27450980392156865
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "40\u201349",
+      "n": 40,
+      "errors": 17,
+      "error_rate": 0.425
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "50\u201359",
+      "n": 21,
+      "errors": 8,
+      "error_rate": 0.38095238095238093
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "60\u201369",
+      "n": 6,
+      "errors": 2,
+      "error_rate": 0.3333333333333333
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "70\u201379",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "80\u201389",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "90\u2013100",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "default",
+      "age_group": "Missing / Out of range",
+      "n": 2,
+      "errors": 2,
+      "error_rate": 1.0
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "18\u201329",
+      "n": 119,
+      "errors": 18,
+      "error_rate": 0.15126050420168066
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "30\u201339",
+      "n": 51,
+      "errors": 17,
+      "error_rate": 0.3333333333333333
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "40\u201349",
+      "n": 40,
+      "errors": 17,
+      "error_rate": 0.425
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "50\u201359",
+      "n": 21,
+      "errors": 7,
+      "error_rate": 0.3333333333333333
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "60\u201369",
+      "n": 6,
+      "errors": 2,
+      "error_rate": 0.3333333333333333
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "70\u201379",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "80\u201389",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "90\u2013100",
+      "n": 0,
+      "errors": 0,
+      "error_rate": null
+    },
+    {
+      "model": "XGBoost",
+      "cut": "69/31",
+      "fit": "tuned",
+      "age_group": "Missing / Out of range",
+      "n": 2,
+      "errors": 1,
+      "error_rate": 0.5
+    }
+  ],
+  "curve_log_loss": {
+    "84/16": {
+      "Random Forest": {
+        "default": [
+          {
+            "trees": 1,
+            "log_loss": 10.105697211902006
+          },
+          {
+            "trees": 10,
+            "log_loss": 0.48242387039468526
+          },
+          {
+            "trees": 20,
+            "log_loss": 0.46985134060571476
+          },
+          {
+            "trees": 30,
+            "log_loss": 0.4666845282302681
+          },
+          {
+            "trees": 40,
+            "log_loss": 0.4714357445064747
+          },
+          {
+            "trees": 50,
+            "log_loss": 0.4624072486332378
+          }
+        ],
+        "tuned": [
+          {
+            "trees": 1,
+            "log_loss": 2.7281520464526334
+          },
+          {
+            "trees": 10,
+            "log_loss": 0.4884395201372129
+          },
+          {
+            "trees": 20,
+            "log_loss": 0.505980744257834
+          },
+          {
+            "trees": 30,
+            "log_loss": 0.49886433788162676
+          },
+          {
+            "trees": 40,
+            "log_loss": 0.49497217813286776
+          },
+          {
+            "trees": 50,
+            "log_loss": 0.4932325720339224
+          }
+        ]
+      },
+      "XGBoost": {
+        "default": [
+          {
+            "trees": 1,
+            "log_loss": 0.5963781631995584
+          },
+          {
+            "trees": 10,
+            "log_loss": 0.5156859625827208
+          },
+          {
+            "trees": 20,
+            "log_loss": 0.5689021963582627
+          },
+          {
+            "trees": 30,
+            "log_loss": 0.5928573354351917
+          },
+          {
+            "trees": 40,
+            "log_loss": 0.6149047537147564
+          },
+          {
+            "trees": 50,
+            "log_loss": 0.637961742172244
+          }
+        ],
+        "tuned": [
+          {
+            "trees": 1,
+            "log_loss": 0.6868594779032413
+          },
+          {
+            "trees": 10,
+            "log_loss": 0.5958761350016728
+          },
+          {
+            "trees": 20,
+            "log_loss": 0.5450805816973481
+          },
+          {
+            "trees": 30,
+            "log_loss": 0.5133686818391363
+          },
+          {
+            "trees": 40,
+            "log_loss": 0.49713678922608634
+          },
+          {
+            "trees": 50,
+            "log_loss": 0.487200259048248
+          }
+        ]
+      }
+    },
+    "69/31": {
+      "Random Forest": {
+        "default": [
+          {
+            "trees": 1,
+            "log_loss": 7.410844622061471
+          },
+          {
+            "trees": 10,
+            "log_loss": 0.8026698398177008
+          },
+          {
+            "trees": 20,
+            "log_loss": 0.4957313274677087
+          },
+          {
+            "trees": 30,
+            "log_loss": 0.4960279994186119
+          },
+          {
+            "trees": 40,
+            "log_loss": 0.48777594096950244
+          },
+          {
+            "trees": 50,
+            "log_loss": 0.4791130208571324
+          }
+        ],
+        "tuned": [
+          {
+            "trees": 1,
+            "log_loss": 2.087351792414083
+          },
+          {
+            "trees": 10,
+            "log_loss": 0.5180016772538693
+          },
+          {
+            "trees": 20,
+            "log_loss": 0.4926898811377907
+          },
+          {
+            "trees": 30,
+            "log_loss": 0.4988497915869412
+          },
+          {
+            "trees": 40,
+            "log_loss": 0.4868787911187317
+          },
+          {
+            "trees": 50,
+            "log_loss": 0.48869664079478725
+          }
+        ]
+      },
+      "XGBoost": {
+        "default": [
+          {
+            "trees": 1,
+            "log_loss": 0.604724870663937
+          },
+          {
+            "trees": 10,
+            "log_loss": 0.5010907818154197
+          },
+          {
+            "trees": 20,
+            "log_loss": 0.5216499643844212
+          },
+          {
+            "trees": 30,
+            "log_loss": 0.5706769205612418
+          },
+          {
+            "trees": 40,
+            "log_loss": 0.6092670348572988
+          },
+          {
+            "trees": 50,
+            "log_loss": 0.6438359582968596
+          }
+        ],
+        "tuned": [
+          {
+            "trees": 1,
+            "log_loss": 0.684279235166924
+          },
+          {
+            "trees": 10,
+            "log_loss": 0.5913864953495632
+          },
+          {
+            "trees": 20,
+            "log_loss": 0.5413345555278742
+          },
+          {
+            "trees": 30,
+            "log_loss": 0.516007148216818
+          },
+          {
+            "trees": 40,
+            "log_loss": 0.49319113867583675
+          },
+          {
+            "trees": 50,
+            "log_loss": 0.48515749701829713
+          }
+        ]
+      }
+    }
+  },
+  "visuals_300_dpi": [
+    "visuals/age_errors_69_31.png",
+    "visuals/age_errors_84_16.png",
+    "visuals/confusion_random_forest_69_31_default.png",
+    "visuals/confusion_random_forest_69_31_tuned.png",
+    "visuals/confusion_random_forest_84_16_default.png",
+    "visuals/confusion_random_forest_84_16_tuned.png",
+    "visuals/confusion_xgboost_69_31_default.png",
+    "visuals/confusion_xgboost_69_31_tuned.png",
+    "visuals/confusion_xgboost_84_16_default.png",
+    "visuals/confusion_xgboost_84_16_tuned.png",
+    "visuals/eda_bmi_pregnancy_rate.png",
+    "visuals/eda_class_totals.png",
+    "visuals/eda_feature_densities.png",
+    "visuals/eda_kendall_lower.png",
+    "visuals/importance_random_forest_69_31_default.png",
+    "visuals/importance_random_forest_69_31_tuned.png",
+    "visuals/importance_random_forest_84_16_default.png",
+    "visuals/importance_random_forest_84_16_tuned.png",
+    "visuals/importance_xgboost_69_31_default.png",
+    "visuals/importance_xgboost_69_31_tuned.png",
+    "visuals/importance_xgboost_84_16_default.png",
+    "visuals/importance_xgboost_84_16_tuned.png",
+    "visuals/log_loss_curve_random_forest_69_31_default.png",
+    "visuals/log_loss_curve_random_forest_69_31_tuned.png",
+    "visuals/log_loss_curve_random_forest_84_16_default.png",
+    "visuals/log_loss_curve_random_forest_84_16_tuned.png",
+    "visuals/log_loss_curve_xgboost_69_31_default.png",
+    "visuals/log_loss_curve_xgboost_69_31_tuned.png",
+    "visuals/log_loss_curve_xgboost_84_16_default.png",
+    "visuals/log_loss_curve_xgboost_84_16_tuned.png"
+  ]
+}
